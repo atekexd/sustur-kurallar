@@ -1,0 +1,633 @@
+{
+  "surum": 4,
+  "guncelleme": "2026-11-26",
+  "esikler": {
+    "cop": 60,
+    "promosyon": 30,
+    "reklam": 25
+  },
+  "birlesimPuani": 15,
+  "kelimeler": [
+    {
+      "k": "bahis",
+      "p": 40,
+      "kat": "bahis"
+    },
+    {
+      "k": "canli bahis",
+      "p": 20,
+      "kat": "bahis"
+    },
+    {
+      "k": "iddaa",
+      "p": 25,
+      "kat": "bahis"
+    },
+    {
+      "k": "kumar",
+      "p": 35,
+      "kat": "bahis"
+    },
+    {
+      "k": "casino",
+      "p": 40,
+      "b": true,
+      "kat": "bahis"
+    },
+    {
+      "k": "kazino",
+      "p": 40,
+      "b": true,
+      "kat": "bahis"
+    },
+    {
+      "k": "slot",
+      "p": 25,
+      "kat": "bahis"
+    },
+    {
+      "k": "rulet",
+      "p": 30,
+      "kat": "bahis"
+    },
+    {
+      "k": "poker",
+      "p": 25,
+      "kat": "bahis"
+    },
+    {
+      "k": "blackjack",
+      "p": 35,
+      "b": true,
+      "kat": "bahis"
+    },
+    {
+      "k": "jackpot",
+      "p": 30,
+      "b": true,
+      "kat": "bahis"
+    },
+    {
+      "k": "aviator",
+      "p": 35,
+      "kat": "bahis"
+    },
+    {
+      "k": "freespin",
+      "p": 45,
+      "b": true,
+      "kat": "bahis"
+    },
+    {
+      "k": "free spin",
+      "p": 45,
+      "b": true,
+      "kat": "bahis"
+    },
+    {
+      "k": "bedava spin",
+      "p": 45,
+      "kat": "bahis"
+    },
+    {
+      "k": "spin",
+      "p": 15,
+      "kat": "bahis"
+    },
+    {
+      "k": "deneme bonus",
+      "p": 50,
+      "b": true,
+      "kat": "bahis"
+    },
+    {
+      "k": "hosgeldin bonus",
+      "p": 40,
+      "b": true,
+      "kat": "bahis"
+    },
+    {
+      "k": "hos geldin bonus",
+      "p": 40,
+      "kat": "bahis"
+    },
+    {
+      "k": "yatirim bonus",
+      "p": 45,
+      "b": true,
+      "kat": "bahis"
+    },
+    {
+      "k": "kayip bonus",
+      "p": 45,
+      "b": true,
+      "kat": "bahis"
+    },
+    {
+      "k": "cevrimsiz",
+      "p": 40,
+      "b": true,
+      "kat": "bahis"
+    },
+    {
+      "k": "cevrim sartsiz",
+      "p": 40,
+      "kat": "bahis"
+    },
+    {
+      "k": "bahis bonus",
+      "p": 30,
+      "b": true,
+      "kat": "bahis"
+    },
+    {
+      "k": "casino bonus",
+      "p": 30,
+      "b": true,
+      "kat": "bahis"
+    },
+    {
+      "k": "bonus",
+      "p": 10,
+      "kat": "bahis"
+    },
+    {
+      "k": "guncel giris",
+      "p": 40,
+      "b": true,
+      "kat": "bahis"
+    },
+    {
+      "k": "giris adres",
+      "p": 35,
+      "b": true,
+      "kat": "bahis"
+    },
+    {
+      "k": "yeni adres",
+      "p": 15,
+      "kat": "bahis"
+    },
+    {
+      "k": "papara",
+      "p": 15,
+      "kat": "bahis"
+    },
+    {
+      "k": "hizli cekim",
+      "p": 25,
+      "kat": "bahis"
+    },
+    {
+      "k": "aninda cekim",
+      "p": 25,
+      "kat": "bahis"
+    },
+    {
+      "k": "sweet bonanza",
+      "p": 45,
+      "b": true,
+      "kat": "bahis"
+    },
+    {
+      "k": "gates of olympus",
+      "p": 45,
+      "b": true,
+      "kat": "bahis"
+    },
+    {
+      "k": "pragmatic",
+      "p": 25,
+      "kat": "bahis"
+    },
+    {
+      "k": "vip uye",
+      "p": 15,
+      "kat": "bahis"
+    },
+    {
+      "k": "garantili kazanc",
+      "p": 35,
+      "kat": "dolandiricilik"
+    },
+    {
+      "k": "kazanc garanti",
+      "p": 35,
+      "kat": "dolandiricilik"
+    },
+    {
+      "k": "icra takib",
+      "p": 20,
+      "kat": "dolandiricilik"
+    },
+    {
+      "k": "hukuk burosu",
+      "p": 15,
+      "kat": "dolandiricilik"
+    },
+    {
+      "k": "avukatlik burosu",
+      "p": 15,
+      "kat": "dolandiricilik"
+    },
+    {
+      "k": "dosyaniz",
+      "p": 10,
+      "kat": "dolandiricilik"
+    },
+    {
+      "k": "faizsiz kredi",
+      "p": 25,
+      "kat": "dolandiricilik"
+    },
+    {
+      "k": "kredi onay",
+      "p": 20,
+      "kat": "dolandiricilik"
+    },
+    {
+      "k": "teslim edilemedi",
+      "p": 25,
+      "kat": "dolandiricilik"
+    },
+    {
+      "k": "adresinizi guncel",
+      "p": 25,
+      "kat": "dolandiricilik"
+    },
+    {
+      "k": "adres guncelle",
+      "p": 25,
+      "kat": "dolandiricilik"
+    },
+    {
+      "k": "gumruk ucret",
+      "p": 30,
+      "kat": "dolandiricilik"
+    },
+    {
+      "k": "hesabiniz askiya",
+      "p": 30,
+      "kat": "dolandiricilik"
+    },
+    {
+      "k": "kartiniz bloke",
+      "p": 30,
+      "kat": "dolandiricilik"
+    },
+    {
+      "k": "aidat iade",
+      "p": 30,
+      "kat": "dolandiricilik"
+    },
+    {
+      "k": "odul kazandiniz",
+      "p": 30,
+      "kat": "dolandiricilik"
+    },
+    {
+      "k": "hediye kazandiniz",
+      "p": 30,
+      "kat": "dolandiricilik"
+    },
+    {
+      "k": "tebrikler kazandiniz",
+      "p": 30,
+      "kat": "dolandiricilik"
+    },
+    {
+      "k": "kampanya",
+      "p": 15,
+      "kat": "reklam"
+    },
+    {
+      "k": "indirim",
+      "p": 15,
+      "kat": "reklam"
+    },
+    {
+      "k": "firsat",
+      "p": 10,
+      "kat": "reklam"
+    },
+    {
+      "k": "kacirma",
+      "p": 10,
+      "kat": "reklam"
+    },
+    {
+      "k": "son gun",
+      "p": 10,
+      "kat": "reklam"
+    },
+    {
+      "k": "kupon",
+      "p": 10,
+      "kat": "reklam"
+    },
+    {
+      "k": "ret icin",
+      "p": 25,
+      "kat": "reklam"
+    },
+    {
+      "k": "ret yaz",
+      "p": 25,
+      "kat": "reklam"
+    },
+    {
+      "k": "mersis",
+      "p": 25,
+      "kat": "reklam"
+    },
+    {
+      "k": "oto boss",
+      "p": 30,
+      "b": true,
+      "kat": "oyun"
+    },
+    {
+      "k": "oto av",
+      "p": 20,
+      "b": true,
+      "kat": "oyun"
+    },
+    {
+      "k": "lonca",
+      "p": 15,
+      "kat": "oyun"
+    }
+  ],
+  "desenler": [
+    {
+      "ad": "yüzde bonus",
+      "r": "%\\s?\\d{2,3}\\s?(hos|bonus|yatirim|kayip|cevrim)",
+      "p": 30,
+      "kat": "bahis"
+    },
+    {
+      "ad": "TL bonus",
+      "r": "\\d{2,5}\\s?(tl|try)?\\s?(deneme|freespin|free spin|spin)",
+      "p": 25,
+      "kat": "bahis"
+    },
+    {
+      "ad": "yüzde indirim",
+      "r": "%\\s?\\d{1,2}\\s?(indirim|ekstra)|\\d{1,2}\\s?%\\s?indirim",
+      "p": 15,
+      "kat": "reklam"
+    },
+    {
+      "ad": "oyun sunucusu seviye aralığı",
+      "r": "\b(1-99|55-120|1-105|1-120)\b",
+      "p": 25,
+      "kat": "oyun"
+    }
+  ],
+  "koruma": {
+    "otpDesen": "(kod|sifre|parola|code)[^0-9]{0,25}\\d{4,8}|\\d{4,8}[^0-9a-z]{0,5}(nolu |numarali )?(dogrulama|onay|tek kullanimlik|giris|guvenlik) ?(kod|sifre)",
+    "otpPuani": -60,
+    "guvenliPuani": -30,
+    "guvenliAlanlar": [
+      "gov.tr",
+      "edu.tr",
+      "turkiye.gov.tr",
+      "ziraatbank.com.tr",
+      "isbank.com.tr",
+      "garantibbva.com.tr",
+      "akbank.com",
+      "yapikredi.com.tr",
+      "halkbank.com.tr",
+      "vakifbank.com.tr",
+      "qnb.com.tr",
+      "denizbank.com",
+      "teb.com.tr",
+      "ing.com.tr",
+      "enpara.com",
+      "kuveytturk.com.tr",
+      "albaraka.com.tr",
+      "fibabanka.com.tr",
+      "sekerbank.com.tr",
+      "odeabank.com.tr",
+      "hsbc.com.tr",
+      "papara.com",
+      "yurticikargo.com",
+      "araskargo.com.tr",
+      "mngkargo.com.tr",
+      "suratkargo.com.tr",
+      "hepsijet.com",
+      "trendyolexpress.com",
+      "ups.com.tr",
+      "dhl.com",
+      "kolaygelsin.com",
+      "sendeo.com.tr",
+      "getir.com",
+      "trendyol.com",
+      "ty.gl",
+      "hepsiburada.com",
+      "n11.com",
+      "amazon.com.tr",
+      "turkcell.com.tr",
+      "vodafone.com.tr",
+      "turktelekom.com.tr"
+    ],
+    "uyariDesen": "yasa ?disi (bahis|kumar)|(bahis|kumar)[^.]{0,60}(suc|yasa ?disi)|kullandirmayiniz",
+    "uyariPuani": -50,
+    "guvenliGonderenler": [
+      "ZIRAATBANK",
+      "VAKIFBANK",
+      "HALKBANK",
+      "ISBANK",
+      "IS BANKASI",
+      "AKBANK",
+      "GARANTI BBVA",
+      "GARANTIBBVA",
+      "YAPI KREDI",
+      "YAPIKREDI",
+      "QNB",
+      "QNB FINANSBANK",
+      "DENIZBANK",
+      "ENPARA",
+      "TEB",
+      "ING",
+      "KUVEYT TURK",
+      "ALBARAKA",
+      "VAKIF KATILIM",
+      "ZIRAAT KATILIM",
+      "BANKKART",
+      "PAPARA",
+      "PAYCELL",
+      "TURKCELL",
+      "TURKTELEKOM",
+      "TURK TELEKOM",
+      "VODAFONE",
+      "E-DEVLET",
+      "EDEVLET",
+      "GIB",
+      "SGK",
+      "MHRS",
+      "PTT",
+      "YURTICI KRG",
+      "ARAS KARGO",
+      "MNG KARGO",
+      "SURAT KARGO",
+      "HEPSIJET",
+      "TY EXPRESS",
+      "DHL eCom",
+      "UPS",
+      "KOLAY GELSIN",
+      "SENDEO",
+      "TRENDYOL",
+      "HEPSIBURADA",
+      "AMAZON",
+      "GETIR",
+      "YEMEKSEPETI",
+      "ISTANBULKRT",
+      "I.B.B.",
+      "AFAD"
+    ],
+    "guvenliGonderenPuani": -40
+  },
+  "link": {
+    "desen": "(?:https?://)?(?:www\\.)?((?:[a-z0-9-]+\\.)+([a-z]{2,10}))(?![a-z0-9-])(?:[/?#][^\\s]*)?",
+    "puan": 10,
+    "supheliPuan": 20,
+    "kumarAlanPuani": 35,
+    "uzantilar": [
+      "com",
+      "net",
+      "org",
+      "info",
+      "biz",
+      "tr",
+      "xyz",
+      "top",
+      "site",
+      "online",
+      "live",
+      "bet",
+      "casino",
+      "vip",
+      "club",
+      "icu",
+      "shop",
+      "fun",
+      "win",
+      "click",
+      "link",
+      "cc",
+      "me",
+      "io",
+      "co",
+      "app",
+      "ly",
+      "gl",
+      "gd",
+      "to",
+      "in",
+      "ru",
+      "ws",
+      "pro",
+      "store",
+      "space",
+      "website",
+      "tk",
+      "ml",
+      "ga",
+      "cf",
+      "gq",
+      "buzz",
+      "monster",
+      "rest",
+      "bond",
+      "sbs",
+      "cfd",
+      "lol",
+      "at",
+      "id",
+      "gy",
+      "su",
+      "ee",
+      "asia"
+    ],
+    "kisaltmalar": [
+      "bit.ly",
+      "bitly.com",
+      "cutt.ly",
+      "t.ly",
+      "tinyurl.com",
+      "rebrand.ly",
+      "shorturl.at",
+      "shorturl.asia",
+      "is.gd",
+      "t.co",
+      "s.id",
+      "rb.gy",
+      "lnk.to",
+      "linktr.ee",
+      "goo.su",
+      "clck.ru",
+      "tiny.cc",
+      "ow.ly",
+      "t.me",
+      "s.gy",
+      "t2m.co",
+      "t2m.io",
+      "cut2.io",
+      "dub.is",
+      "b2h.to"
+    ],
+    "supheliUzantilar": [
+      "xyz",
+      "top",
+      "site",
+      "online",
+      "live",
+      "bet",
+      "casino",
+      "vip",
+      "club",
+      "icu",
+      "shop",
+      "fun",
+      "win",
+      "click",
+      "link",
+      "cc",
+      "buzz",
+      "monster",
+      "sbs",
+      "cfd",
+      "bond",
+      "lol",
+      "rest",
+      "tk",
+      "ml",
+      "ga",
+      "cf",
+      "gq",
+      "ws",
+      "pro",
+      "space",
+      "website",
+      "store",
+      "info"
+    ],
+    "kumarAlanKelimeleri": [
+      "bet",
+      "bahis",
+      "casino",
+      "kazino",
+      "slot",
+      "spin",
+      "bonus",
+      "jackpot",
+      "rulet"
+    ]
+  },
+  "gonderen": {
+    "sabitHatPuani": 45,
+    "yabanciLinkPuani": 30,
+    "mobilSupheliLinkPuani": 20
+  }
+}
