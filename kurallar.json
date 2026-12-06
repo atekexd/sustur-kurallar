@@ -1,6 +1,6 @@
 {
-  "surum": 4,
-  "guncelleme": "2026-11-26",
+  "surum": 5,
+  "guncelleme": "2026-12-06",
   "esikler": {
     "cop": 60,
     "promosyon": 30,
@@ -385,7 +385,7 @@
     }
   ],
   "koruma": {
-    "otpDesen": "(kod|sifre|parola|code)[^0-9]{0,25}\\d{4,8}|\\d{4,8}[^0-9a-z]{0,5}(nolu |numarali )?(dogrulama|onay|tek kullanimlik|giris|guvenlik) ?(kod|sifre)",
+    "otpDesen": "(kod|sifre|parola|code)[^0-9]{0,25}\\d{4,8}|\\d{4,8}[^0-9a-z]{0,5}(nolu |numarali )?(dogrulama|onay|tek kullanimlik|giris|guvenlik) ?(kod|sifre)|\\d{4,8} (senin|is your)[^0-9]{0,25}(kodun|code)|\\d{4,8}[^0-9]{0,40}kimseyle paylas|kimseyle paylas[^0-9]{0,40}\\d{4,8}",
     "otpPuani": -60,
     "guvenliPuani": -30,
     "guvenliAlanlar": [
